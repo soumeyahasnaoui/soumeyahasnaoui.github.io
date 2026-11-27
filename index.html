@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soumeya Hasnaoui — Model · Dubai</title>
+<meta name="description" content="Soumeya Hasnaoui, model based in Dubai. Represented by Speed Marketing Agency.">
+<meta name="theme-color" content="#f8f3ec">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/share.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soumeya Hasnaoui">
+<meta property="og:description" content="Model · Represented by Speed Marketing Agency">
+<meta property="og:image" content="https://soumeyahasnaoui.github.io/media/share.jpg">
+<meta property="og:url" content="https://soumeyahasnaoui.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="switch" role="tablist" aria-label="Page">
+    <span class="pill" aria-hidden="true"></span>
+    <button type="button" class="tab" role="tab" data-view="home" aria-selected="true" data-i18n="tabHome">Home</button>
+    <button type="button" class="tab" role="tab" data-view="work" aria-selected="false" data-i18n="tabWork">Work</button>
+  </div>
+  <nav class="lang" aria-label="Language">
+    <button type="button" data-lang="en" lang="en">EN</button>
+    <button type="button" data-lang="fr" lang="fr">FR</button>
+    <button type="button" data-lang="ar" lang="ar">ع</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= HOME ================= -->
+  <div class="view on" id="view-home" data-view="home" role="tabpanel">
+    <section class="hero" aria-label="Soumeya Hasnaoui">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="media/hero-poster.jpg" aria-hidden="true">
+          <source src="media/hero-720.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+      </div>
+      <h1 class="masthead" lang="en" dir="ltr">
+        <span class="mh-first">Soumeya</span>
+        <span class="mh-last">Hasnaoui</span>
+      </h1>
+      <div class="coverlines">
+        <p class="cl-main" data-i18n="subtitle">Model · Dubai</p>
+        <p class="cl-sub" data-i18n="represented">Represented by Speed Marketing Agency</p>
+      </div>
+    </section>
+
+    <section class="links" id="links" aria-label="Links"></section>
+  </div>
+
+  <!-- ================= WORK ================= -->
+  <div class="view" id="view-work" data-view="work" role="tabpanel" hidden>
+    <section class="work-head">
+      <p class="label" data-i18n="workLabel">Portfolio</p>
+      <h2 class="work-title" data-i18n="workTitle">The Work</h2>
+      <p class="work-sub" data-i18n="workSub">Make-up &amp; fashion photoshoots</p>
+    </section>
+    <div id="shoots"></div>
+    <section class="work-end">
+      <a class="btn-book js-book" href="#" data-track="book-work"><span data-i18n="book">Book Soumeya</span></a>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <p class="foot-sh" lang="en">SH</p>
+    <p data-i18n="represented">Represented by Speed Marketing Agency</p>
+  </footer>
+</main>
+
+<!-- WHATSAPP BOOKING (always visible) -->
+<a class="wa-float" href="#" data-track="book-whatsapp-float">
+  <span class="wa-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>
+  <span data-i18n="waFloat">Book on WhatsApp</span>
+</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Viewer" hidden>
+  <p class="lb-title" id="lbTitle"></p>
+  <button type="button" class="lb-close" aria-label="Close"><span></span><span></span></button>
+  <ul class="lb-track" id="lbTrack"></ul>
+  <p class="lb-count" id="lbCount"></p>
+</div>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
